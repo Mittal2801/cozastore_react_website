@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+.bg2_main{
+    position: absolute;
+}
+.content2{
+    position: relative;
+}
+.box{
+    border: 3px solid gray;
+    top: 10%;
+    position: relative;
+    margin-left: 100px;
+    margin-bottom: 250px;
+    width: 60%;
+}
+.img_box{
+    position: absolute;
+    top: -15%;
+    left: -8%;
+}
+.box2{
+    border: 3px solid gray;
+    top: 10%;
+    position: relative;
+    margin-left: 100px;
+    margin-bottom: 250px;
+    width: 60%;
+    height: 60%;
+}
+.img_box2{
+    position: absolute;
+    top: -15%;
+    left: -8%;
+}
+.border-line{
+    border: 1px solid gray;
+}
+.mainslide{
+    position: absolute;
+    
+
+}
+.slidecontent{
+    position: relative;
+}
